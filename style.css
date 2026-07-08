@@ -1,0 +1,21 @@
+header{
+background-color: blue;
+color: blueviolet;
+text-align: center;
+max-width: 800px;
+margin: auto;
+padding: 16px;
+}
+
+main{
+background-color: aquamarine;
+color: brown;
+max-width: 800px;
+margin: auto;
+padding: 16px;
+}
+
+img{
+width: 80px;
+height: 80px;
+}
