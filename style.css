@@ -1,21 +1,60 @@
-header{
-background-color: blue;
-color: blueviolet;
-text-align: center;
-max-width: 800px;
-margin: auto;
-padding: 16px;
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fonte universal herdada por todo o site */
+    margin: 0; /* Remove margens padrão do navegador */
+    padding: 0;
 }
 
-main{
-background-color: aquamarine;
-color: brown;
-max-width: 800px;
-margin: auto;
-padding: 16px;
+header {
+    background-color: #b4bcb5; /* Cor de fundo */
+    color: #013005; /* Cor da fonte */
+    text-align: center; /* Centraliza o texto horizontalmente */
+    max-width: 800px; /* Define a largura máxima que o elemento pode ter */
+    margin: 0 auto; /* Centraliza o bloco inteiro na tela */
+    padding: 16px; /* Espaçamento interno entre a borda e o conteúdo */
 }
 
-img{
-width: 80px;
-height: 80px;
+h1 {
+    color: #17048f;
 }
+
+main {
+    background-color: #e2e7cc;
+    color: #013005;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+article {
+    display: flex;
+    margin-bottom: 60px; /* Empurra o artigo de baixo, criando espaço */
+}
+
+img {
+    width: 150px; /* Define a largura fixa da imagem */
+    height: 150px; /* Define a altura fixa da imagem */
+    border: 2px solid #17048f; /* Adiciona uma borda sólida de 2px na cor azul/roxa */
+    display: block; /* Transforma a imagem em um bloco para aceitar margens verticais e quebra de linha */
+    margin: 0 auto; /* Centraliza a imagem horizontalmente na tela */
+    align-self: center;
+}
+
+.artigo-autor {
+    font-weight: bold; /* Deixa o texto em negrito */
+}
+
+.texto-curto {
+    max-width: 65ch; /* Limita a linha a cerca de 45 caracteres */
+}
+
+footer {
+    background-color: #b4bcb5; /* Mesma cor escura do texto do header para combinar */
+    color: #013005; /* Cor da fonte branca para dar contraste e leitura */
+    text-align: center; /* Centraliza o texto horizontalmente */
+    max-width: 800px; /* Mantém o mesmo alinhamento do header e do main */
+    margin: 0 auto; /* Centraliza o bloco inteiro na tela */
+    padding: 20px; /* Cria um espaçamento interno para o fundo aparecer bem */
+    font-size: 14px; /* Deixa o texto do rodapé um pouco menor e discreto */
+}
+
+
